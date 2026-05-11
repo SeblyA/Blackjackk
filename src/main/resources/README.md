@@ -45,7 +45,12 @@ BlackjackGame manages the flow of the game.
 1. Add a dealer.
 2. Let players choose Hit or Stay.
 3. Add betting.
-4. Add multiple rounds.
 5. Track wins and losses.
 6. Add better Ace logic for multiple Aces.
 7. Add colored console output.
+
+## Future Improvements
+
+    Add multiple rounds
+    - After one game ends, ask if the player wants to play again
+    - Reuse or reshuffle the deck
