@@ -13,4 +13,5 @@ public enum BettingOption {
             return amount;
         }
 
+
 }
