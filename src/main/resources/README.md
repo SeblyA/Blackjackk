@@ -1,4 +1,6 @@
 # Blackjack - Maven Project
+<img width="289" height="144" alt="Screenshot 2026-05-11 at 10 13 49 AM" src="https://github.com/user-attachments/assets/46367673-03f3-4c94-a851-baee1b124c23" />
+
 
 This project is based on Module 5: Class Interactions.
 
@@ -12,6 +14,8 @@ It demonstrates:
 * Object collaboration between Deck, Hand, Player, and BlackjackGame
 
 ## Project structure
+<img width="491" height="525" alt="Screenshot 2026-05-11 at 10 18 24 AM" src="https://github.com/user-attachments/assets/46e7f1ec-9e72-4432-b372-9fdd84ae47d6" />
+
 
 
 ### How to run
@@ -19,16 +23,12 @@ It demonstrates:
 From the project root:
 
 mvn clean test
+
 mvn exec:java
 
 ### OOP design
 
-Has-A relationships
-Deck has many Cards
-Hand has many Cards
-Player has one Hand
-BlackjackGame has one Deck
-BlackjackGame has many Players
+<img width="335" height="131" alt="Screenshot 2026-05-11 at 10 19 40 AM" src="https://github.com/user-attachments/assets/dfb6ae9f-c597-40ff-8bba-86fe84a0d62c" />
 
 ### Important teaching idea
 
