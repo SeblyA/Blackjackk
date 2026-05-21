@@ -12,6 +12,7 @@ import com.skills4it.blackjack.enums.Suit;
  * This class does NOT know about Deck, Hand, Player, or Game.
  * That keeps the class loosely coupled.
  */
+
 public class Card {
     private final Suit suit;
     private final Rank rank;
